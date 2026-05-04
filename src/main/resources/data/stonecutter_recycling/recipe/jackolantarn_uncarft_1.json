@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:jack_o_lantern",
+    "result":  {
+                   "id":  "minecraft:carved_pumpkin",
+                   "count":  1
+               }
+}

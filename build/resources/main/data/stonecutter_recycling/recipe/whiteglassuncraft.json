@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:white_stained_glass",
+    "result":  {
+                   "id":  "minecraft:white_dye",
+                   "count":  1
+               }
+}

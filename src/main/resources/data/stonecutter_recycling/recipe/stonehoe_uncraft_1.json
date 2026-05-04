@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:stone_hoe",
+    "result":  {
+                   "id":  "minecraft:cobblestone",
+                   "count":  2
+               }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:beacon",
+    "result":  {
+                   "id":  "minecraft:nether_star",
+                   "count":  1
+               }
+}

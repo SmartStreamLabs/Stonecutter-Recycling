@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:glistering_melon_slice",
+    "result":  {
+                   "id":  "minecraft:gold_nugget",
+                   "count":  8
+               }
+}

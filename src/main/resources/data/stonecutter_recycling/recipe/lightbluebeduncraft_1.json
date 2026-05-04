@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:light_blue_bed",
+    "result":  {
+                   "id":  "minecraft:mud_brick_wall",
+                   "count":  3
+               }
+}

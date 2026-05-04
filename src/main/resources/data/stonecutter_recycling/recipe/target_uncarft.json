@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:target",
+    "result":  {
+                   "id":  "minecraft:redstone",
+                   "count":  4
+               }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:birch_button",
+    "result":  {
+                   "id":  "minecraft:birch_planks",
+                   "count":  1
+               }
+}

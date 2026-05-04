@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:candle",
+    "result":  {
+                   "id":  "minecraft:honeycomb",
+                   "count":  1
+               }
+}

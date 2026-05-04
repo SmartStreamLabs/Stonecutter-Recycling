@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:conduit",
+    "result":  {
+                   "id":  "minecraft:heart_of_the_sea",
+                   "count":  1
+               }
+}

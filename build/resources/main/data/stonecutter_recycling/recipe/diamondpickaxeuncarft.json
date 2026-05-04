@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:diamond_pickaxe",
+    "result":  {
+                   "id":  "minecraft:diamond",
+                   "count":  3
+               }
+}

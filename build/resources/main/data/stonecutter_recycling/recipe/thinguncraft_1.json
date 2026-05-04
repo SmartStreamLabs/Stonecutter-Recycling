@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:mojang_banner_pattern",
+    "result":  {
+                   "id":  "minecraft:paper",
+                   "count":  1
+               }
+}

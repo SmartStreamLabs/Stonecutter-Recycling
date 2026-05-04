@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:golden_apple",
+    "result":  {
+                   "id":  "minecraft:apple",
+                   "count":  1
+               }
+}

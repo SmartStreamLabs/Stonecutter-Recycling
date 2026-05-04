@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:iron_trapdoor",
+    "result":  {
+                   "id":  "minecraft:iron_ingot",
+                   "count":  4
+               }
+}

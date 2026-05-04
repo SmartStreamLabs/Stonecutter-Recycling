@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:black_candle",
+    "result":  {
+                   "id":  "minecraft:candle",
+                   "count":  1
+               }
+}

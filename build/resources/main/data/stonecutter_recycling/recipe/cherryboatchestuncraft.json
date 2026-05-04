@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:cherry_chest_boat",
+    "result":  {
+                   "id":  "minecraft:cherry_boat",
+                   "count":  1
+               }
+}

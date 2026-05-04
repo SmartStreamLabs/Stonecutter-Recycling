@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:baked_potato",
+    "result":  {
+                   "id":  "minecraft:potato",
+                   "count":  1
+               }
+}

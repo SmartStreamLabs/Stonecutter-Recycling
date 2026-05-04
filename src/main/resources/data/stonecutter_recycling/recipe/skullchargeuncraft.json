@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:skull_banner_pattern",
+    "result":  {
+                   "id":  "minecraft:wither_skeleton_skull",
+                   "count":  1
+               }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:amethyst_cluster",
+    "result":  {
+                   "id":  "minecraft:amethyst_shard",
+                   "count":  6
+               }
+}

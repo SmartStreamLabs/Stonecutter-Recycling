@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:firework_rocket",
+    "result":  {
+                   "id":  "minecraft:paper",
+                   "count":  1
+               }
+}

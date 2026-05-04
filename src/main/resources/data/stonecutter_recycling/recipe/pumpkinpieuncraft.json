@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:pumpkin_pie",
+    "result":  {
+                   "id":  "minecraft:egg",
+                   "count":  1
+               }
+}

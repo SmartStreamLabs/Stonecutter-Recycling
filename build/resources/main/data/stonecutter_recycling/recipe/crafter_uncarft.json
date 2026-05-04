@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:crafter",
+    "result":  {
+                   "id":  "minecraft:redstone",
+                   "count":  2
+               }
+}

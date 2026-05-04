@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:lime_banner",
+    "result":  {
+                   "id":  "minecraft:lime_wool",
+                   "count":  6
+               }
+}

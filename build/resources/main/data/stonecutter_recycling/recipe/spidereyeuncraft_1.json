@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:fermented_spider_eye",
+    "result":  {
+                   "id":  "minecraft:spider_eye",
+                   "count":  1
+               }
+}

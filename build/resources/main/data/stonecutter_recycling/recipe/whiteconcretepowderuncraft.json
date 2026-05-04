@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:white_concrete_powder",
+    "result":  {
+                   "id":  "minecraft:white_dye",
+                   "count":  1
+               }
+}

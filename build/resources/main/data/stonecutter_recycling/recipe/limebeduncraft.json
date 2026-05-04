@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:lime_bed",
+    "result":  {
+                   "id":  "minecraft:lime_wool",
+                   "count":  3
+               }
+}

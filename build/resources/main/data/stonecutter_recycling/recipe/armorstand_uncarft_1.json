@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:armor_stand",
+    "result":  {
+                   "id":  "minecraft:smooth_stone_slab",
+                   "count":  1
+               }
+}

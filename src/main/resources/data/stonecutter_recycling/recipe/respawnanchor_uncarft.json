@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:respawn_anchor",
+    "result":  {
+                   "id":  "minecraft:crying_obsidian",
+                   "count":  6
+               }
+}

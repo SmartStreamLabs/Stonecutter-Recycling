@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:enchanting_table",
+    "result":  {
+                   "id":  "minecraft:book",
+                   "count":  1
+               }
+}

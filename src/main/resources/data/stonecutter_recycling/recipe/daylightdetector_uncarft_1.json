@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:daylight_detector",
+    "result":  {
+                   "id":  "minecraft:quartz",
+                   "count":  3
+               }
+}

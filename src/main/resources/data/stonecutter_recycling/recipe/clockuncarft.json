@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:clock",
+    "result":  {
+                   "id":  "minecraft:gold_ingot",
+                   "count":  4
+               }
+}

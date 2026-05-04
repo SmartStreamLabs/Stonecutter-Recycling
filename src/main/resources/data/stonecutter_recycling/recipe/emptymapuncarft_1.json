@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:map",
+    "result":  {
+                   "id":  "minecraft:paper",
+                   "count":  8
+               }
+}

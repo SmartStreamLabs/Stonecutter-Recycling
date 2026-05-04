@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:cooked_salmon",
+    "result":  {
+                   "id":  "minecraft:salmon",
+                   "count":  1
+               }
+}

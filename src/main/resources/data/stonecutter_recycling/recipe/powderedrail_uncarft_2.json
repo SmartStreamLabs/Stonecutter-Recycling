@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:powered_rail",
+    "result":  {
+                   "id":  "minecraft:redstone",
+                   "count":  1
+               }
+}

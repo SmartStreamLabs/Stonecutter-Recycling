@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:trapped_chest",
+    "result":  {
+                   "id":  "minecraft:tripwire_hook",
+                   "count":  1
+               }
+}

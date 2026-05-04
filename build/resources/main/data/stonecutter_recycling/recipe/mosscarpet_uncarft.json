@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:moss_carpet",
+    "result":  {
+                   "id":  "minecraft:moss_block",
+                   "count":  2
+               }
+}

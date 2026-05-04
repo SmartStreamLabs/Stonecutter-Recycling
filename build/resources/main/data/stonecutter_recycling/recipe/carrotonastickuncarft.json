@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:carrot_on_a_stick",
+    "result":  {
+                   "id":  "minecraft:carrot",
+                   "count":  1
+               }
+}

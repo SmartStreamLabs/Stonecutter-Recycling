@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:beacon",
+    "result":  {
+                   "id":  "minecraft:obsidian",
+                   "count":  3
+               }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:fire_charge",
+    "result":  {
+                   "id":  "minecraft:blaze_powder",
+                   "count":  1
+               }
+}

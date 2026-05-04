@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:soul_torch",
+    "result":  {
+                   "id":  "minecraft:soul_sand",
+                   "count":  1
+               }
+}

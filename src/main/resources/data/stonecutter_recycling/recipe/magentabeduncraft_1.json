@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:magenta_bed",
+    "result":  {
+                   "id":  "minecraft:oak_planks",
+                   "count":  3
+               }
+}

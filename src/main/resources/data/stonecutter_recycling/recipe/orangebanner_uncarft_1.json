@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:orange_banner",
+    "result":  {
+                   "id":  "minecraft:orange_wool",
+                   "count":  6
+               }
+}

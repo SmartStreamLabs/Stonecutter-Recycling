@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:calibrated_sculk_sensor",
+    "result":  {
+                   "id":  "minecraft:amethyst_shard",
+                   "count":  3
+               }
+}

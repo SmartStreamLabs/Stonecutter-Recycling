@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:end_crystal",
+    "result":  {
+                   "id":  "minecraft:ghast_tear",
+                   "count":  1
+               }
+}

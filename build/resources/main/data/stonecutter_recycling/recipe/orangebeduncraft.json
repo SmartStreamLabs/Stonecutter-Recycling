@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:orange_bed",
+    "result":  {
+                   "id":  "minecraft:orange_wool",
+                   "count":  3
+               }
+}

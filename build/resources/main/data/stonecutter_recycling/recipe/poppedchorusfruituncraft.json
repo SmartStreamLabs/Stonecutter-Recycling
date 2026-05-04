@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:popped_chorus_fruit",
+    "result":  {
+                   "id":  "minecraft:chorus_fruit",
+                   "count":  1
+               }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:smoker",
+    "result":  {
+                   "id":  "minecraft:furnace",
+                   "count":  1
+               }
+}

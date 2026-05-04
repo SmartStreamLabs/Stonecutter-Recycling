@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:diamond_shovel",
+    "result":  {
+                   "id":  "minecraft:stick",
+                   "count":  2
+               }
+}

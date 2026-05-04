@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:creeper_banner_pattern",
+    "result":  {
+                   "id":  "minecraft:paper",
+                   "count":  1
+               }
+}

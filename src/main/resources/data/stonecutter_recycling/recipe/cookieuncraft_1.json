@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:cookie",
+    "result":  {
+                   "id":  "minecraft:cocoa_beans",
+                   "count":  1
+               }
+}

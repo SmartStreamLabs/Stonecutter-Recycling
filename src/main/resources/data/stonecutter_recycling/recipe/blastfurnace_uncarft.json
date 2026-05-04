@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:blast_furnace",
+    "result":  {
+                   "id":  "minecraft:furnace",
+                   "count":  1
+               }
+}

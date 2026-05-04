@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:glow_item_frame",
+    "result":  {
+                   "id":  "minecraft:item_frame",
+                   "count":  1
+               }
+}

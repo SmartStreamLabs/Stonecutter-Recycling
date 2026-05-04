@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:recovery_compass",
+    "result":  {
+                   "id":  "minecraft:echo_shard",
+                   "count":  8
+               }
+}

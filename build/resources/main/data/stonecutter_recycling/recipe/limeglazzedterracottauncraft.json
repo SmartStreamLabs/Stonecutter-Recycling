@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:lime_glazed_terracotta",
+    "result":  {
+                   "id":  "minecraft:lime_terracotta",
+                   "count":  1
+               }
+}

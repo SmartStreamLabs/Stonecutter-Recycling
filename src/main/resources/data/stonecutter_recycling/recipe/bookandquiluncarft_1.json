@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:writable_book",
+    "result":  {
+                   "id":  "minecraft:book",
+                   "count":  1
+               }
+}

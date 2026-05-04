@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:brewing_stand",
+    "result":  {
+                   "id":  "minecraft:blaze_rod",
+                   "count":  1
+               }
+}

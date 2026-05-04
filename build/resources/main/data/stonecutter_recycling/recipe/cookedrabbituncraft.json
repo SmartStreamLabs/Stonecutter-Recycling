@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:cooked_rabbit",
+    "result":  {
+                   "id":  "minecraft:rabbit",
+                   "count":  1
+               }
+}

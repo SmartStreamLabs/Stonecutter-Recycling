@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "stonecutter_recycling",
+  "version": "0.0.1",
+  "name": "Stonecutter Recycling",
+  "description": "Uncraft every item in the stone cutter!",
+  "authors": [
+    "SmartStreamLabs"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/smartstreamlabs/projects"
+  },
+  "license": "All Rights Reserved",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smartstreamlabs.stonecutterrecycling.StonecutterRecyclingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "26.1.2",
+    "java": ">=25"
+  }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:brown_candle",
+    "result":  {
+                   "id":  "minecraft:brown_dye",
+                   "count":  1
+               }
+}

@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:dispenser",
+    "result":  {
+                   "id":  "minecraft:cobblestone",
+                   "count":  7
+               }
+}

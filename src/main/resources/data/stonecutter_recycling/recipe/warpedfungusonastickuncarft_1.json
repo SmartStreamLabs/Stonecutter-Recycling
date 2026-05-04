@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:warped_fungus_on_a_stick",
+    "result":  {
+                   "id":  "minecraft:fishing_rod",
+                   "count":  1
+               }
+}

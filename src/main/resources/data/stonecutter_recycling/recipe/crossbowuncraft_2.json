@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:crossbow",
+    "result":  {
+                   "id":  "minecraft:string",
+                   "count":  2
+               }
+}

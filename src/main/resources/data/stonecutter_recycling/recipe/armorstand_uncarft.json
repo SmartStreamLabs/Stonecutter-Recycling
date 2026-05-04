@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:armor_stand",
+    "result":  {
+                   "id":  "minecraft:stick",
+                   "count":  6
+               }
+}

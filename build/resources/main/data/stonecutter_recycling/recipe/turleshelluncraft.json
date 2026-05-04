@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:turtle_helmet",
+    "result":  {
+                   "id":  "minecraft:turtle_scute",
+                   "count":  5
+               }
+}

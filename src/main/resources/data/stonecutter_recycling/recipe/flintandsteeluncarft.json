@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:flint_and_steel",
+    "result":  {
+                   "id":  "minecraft:flint",
+                   "count":  1
+               }
+}

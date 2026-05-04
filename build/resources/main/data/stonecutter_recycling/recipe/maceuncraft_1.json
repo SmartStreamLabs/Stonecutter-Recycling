@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:mace",
+    "result":  {
+                   "id":  "minecraft:breeze_rod",
+                   "count":  1
+               }
+}

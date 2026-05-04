@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:golden_sword",
+    "result":  {
+                   "id":  "minecraft:stick",
+                   "count":  1
+               }
+}

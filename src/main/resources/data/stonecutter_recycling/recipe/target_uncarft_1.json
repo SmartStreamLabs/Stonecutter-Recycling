@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:target",
+    "result":  {
+                   "id":  "minecraft:hay_block",
+                   "count":  1
+               }
+}

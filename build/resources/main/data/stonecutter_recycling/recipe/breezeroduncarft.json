@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:breeze_rod",
+    "result":  {
+                   "id":  "minecraft:wind_charge",
+                   "count":  4
+               }
+}

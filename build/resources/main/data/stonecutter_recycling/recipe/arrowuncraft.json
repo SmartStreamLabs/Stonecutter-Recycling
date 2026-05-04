@@ -1,0 +1,8 @@
+﻿{
+    "type":  "minecraft:stonecutting",
+    "ingredient":  "minecraft:arrow",
+    "result":  {
+                   "id":  "minecraft:flint",
+                   "count":  1
+               }
+}
